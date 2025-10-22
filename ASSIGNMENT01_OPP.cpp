@@ -1,5 +1,3 @@
-main.cpp
-
 #include "Student.h"
 
 int main() {
@@ -24,4 +22,5 @@ int main() {
     s3.displaygrade();
 
     return 0;
+
 }
